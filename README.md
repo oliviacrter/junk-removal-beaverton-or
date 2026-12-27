@@ -35,10 +35,11 @@ Pricing follows a load-based model. Volume, item type, labor required, and acces
 
 | Load Size | Description | Typical Range |
 |-----------|-------------|---------------|
-| Single item | Sofa, mattress, or appliance | From $99 |
-| Small load | ¼ truck or less | $150 – $250 |
-| Medium load | ½ truck | $350 – $500 |
-| Large cleanout | Full truck | $550 – $900+ |
+| Smallest pickup | Sofa, mattress, or appliance | From $99 |
+| Small load | Less than ¼ truck | $150 – $250 |
+| Quarter load | ¼ truck | $350 – $500 |
+| Half load | ½ truck | $550 – $750 |
+| Full truck | Full truck | $900 – $1,200 |
 
 **Factors that affect price:**
 
